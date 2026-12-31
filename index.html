@@ -29,25 +29,24 @@
 <body>
 
 <h1>Privacy Policy — Irish Visa Decision Checker</h1>
-<p class="updated">Last updated: August 15, 2026</p>
+<p class="updated">Last updated: December 31, 2026</p>
 
 <h2>What this extension does</h2>
-<p>Irish Visa Decision Checker looks up publicly available Dublin Embassy visa decision records so you can check the status of an Irish visa application number without leaving your browser.</p>
+<p>Irish Visa Decision Checker looks up the decisions list that the Irish Embassy in New Delhi publishes at <code>ireland.ie</code>, so you can check the status of an Irish visa application number without leaving your browser.</p>
 
 <h2>Data we collect</h2>
 <p><strong>We do not collect, transmit, or store your application number anywhere outside your own browser.</strong></p>
 <ul>
-  <li>The application number you type is used only to search a decisions dataset that the extension downloads in full from GitHub (<code>raw.githubusercontent.com</code>) or Hugging Face (<code>huggingface.co</code>). Your number is never sent to us, to those hosts, or to any other server — the search happens entirely on your device.</li>
-  <li>The dataset itself (public decision records, not tied to you) and your most recent search result are cached locally using Chrome's <code>storage</code> API so the extension works faster and offline for up to 24 hours. This data never leaves your device and is not accessible to us.</li>
+  <li>The application number you type is used only to search a decisions spreadsheet that the extension downloads in full from the embassy's own site (<code>www.ireland.ie</code>). Your number is never sent to us, to that site, or to any other server — the search happens entirely on your device.</li>
+  <li>The spreadsheet itself (public decision records, not tied to you) and your most recent search result are cached locally in your browser's <code>localStorage</code> so the extension loads faster. The cached spreadsheet is reused for up to 3 hours; if <code>ireland.ie</code> cannot be reached, a copy up to 3 days old may be shown instead, and the extension says so on screen when it does. This data never leaves your device and is not accessible to us.</li>
   <li>We do not use analytics, tracking, or advertising services of any kind.</li>
 </ul>
 
 <h2>Permissions</h2>
 <ul>
-  <li><code>storage</code> — cache the downloaded dataset and your last search result locally.</li>
   <li><code>activeTab</code> — allow the popup to open.</li>
-  <li><code>alarms</code> — scheduled periodic refresh of the cached dataset.</li>
-  <li>Host access to <code>raw.githubusercontent.com</code> and <code>huggingface.co</code> — the two sources the extension downloads the public decisions dataset from.</li>
+  <li><code>alarms</code> — scheduled periodic refresh of the cached spreadsheet.</li>
+  <li>Host access to <code>www.ireland.ie</code> — the embassy site the extension downloads the public decisions spreadsheet from. This is the only host it contacts.</li>
 </ul>
 
 <h2>Data sharing</h2>
